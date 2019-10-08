@@ -1,6 +1,7 @@
 Here is a list of binary packages of cnping.
 
 * [Arch Linux User Repository (Outdated)](https://aur.archlinux.org/packages/cnping-git)
+* [Void Linux](https://github.com/void-linux/void-packages/pull/14805#issuecomment-539566376)
 * [Fedora Copr](https://copr.fedorainfracloud.org/coprs/dreua/cnping/)
 * [Microsoft Windows](https://github.com/cntools/cnping/releases)
 
